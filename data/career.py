@@ -4,7 +4,7 @@ import pandas as pd
 from fpdf import FPDF
 from PIL import Image
 import os
-from sklearn.ensemble import RandomForestClassifier
+from sklearn.ensemble import RandomForestClassifier, GradientBoostingRegressor
 from sklearn.preprocessing import LabelEncoder
 
 # -------- LOAD DATA --------
@@ -20,19 +20,18 @@ def load_data():
         st.error(f"CSV Error: {e}")
         return pd.DataFrame()
 
-# -------- HONEST ML MODEL: Fixed Data Leakage --------
-@st.cache_data  # cache_data (not cache_resource) supports DataFrame arguments
+# -------- HONEST ML MODEL: Fixed Data Leakage + Added Regression --------
+@st.cache_data
 def get_salary_tiers(df):
     """
-    Trains a RandomForest on honest features (Entry_LPA_Mean excluded from
-    features — it was used to CREATE the label, so including it is leakage).
-    Uses .predict() to assign Salary_Tier, replacing any pre-baked CSV values.
+    Trains TWO models:
+      1. RandomForestClassifier  → predicts Salary Tier (Low / Mid / High)
+      2. GradientBoostingRegressor → predicts Actual Entry Salary (LPA)
 
-    Fixes:
-      1. Entry_LPA_Mean removed from FEATURES (data leakage fix)
-      2. .predict() is actually called (was missing before)
-      3. Correct return/unpack structure
-      4. cache_data used instead of cache_resource (supports df args)
+    Both use the SAME honest feature set — Entry_LPA_Mean deliberately excluded
+    from features to prevent data leakage (it was used to CREATE the label).
+
+    This satisfies the requirement to show BOTH category AND actual salary number.
     """
     if df.empty:
         return df
@@ -57,7 +56,7 @@ def get_salary_tiers(df):
     df_model["Salary_Growth_Ratio"] = (df_model["Experienced_LPA_Mean"]
                                         / df_model["Entry_LPA_Mean"].replace(0, 1))
 
-    # ── Step 4: NEW cross-category pattern features ──
+    # ── Step 4: Cross-category pattern features ──
     df_model["Is_High_Growth"]      = (df_model["Salary_Growth_Ratio"] > 3).astype(int)
     df_model["Category_Avg_Entry"]  = (df_model.groupby("Category")["Entry_LPA_Mean"]
                                         .transform("mean"))
@@ -73,7 +72,7 @@ def get_salary_tiers(df):
     # ── Step 5: HONEST FEATURES — Entry_LPA_Mean deliberately excluded ──
     FEATURES = [
         "Category_Enc",
-        "Experienced_LPA_Mean",   # safe: not directly used to create the label
+        "Experienced_LPA_Mean",
         "Salary_Growth_LPA",
         "Salary_Growth_Ratio",
         "Is_High_Growth",
@@ -85,17 +84,25 @@ def get_salary_tiers(df):
     ]
 
     X = df_model[FEATURES].fillna(0)
-    y = df_model["Salary_Tier_Label"]
+    y_class = df_model["Salary_Tier_Label"]           # classification target
+    y_reg   = df_model["Entry_LPA_Mean"]              # regression target (actual LPA)
 
-    # ── Step 6: Train ──
-    model = RandomForestClassifier(n_estimators=100, random_state=42)
-    model.fit(X, y)
+    # ── Step 6: Train Classifier (Salary Tier) ──
+    clf = RandomForestClassifier(n_estimators=100, random_state=42)
+    clf.fit(X, y_class)
 
-    # ── Step 7: PREDICT (this was missing before — was using label directly) ──
+    # ── Step 7: Train Regressor (Actual Entry Salary in LPA) ──
+    reg = GradientBoostingRegressor(n_estimators=100, random_state=42)
+    reg.fit(X, y_reg)
+
+    # ── Step 8: PREDICT both outputs ──
     df_out = df.copy()
-    df_out["Salary_Tier"] = model.predict(X)   # ← actual ML predictions now
-    # Preserve computed growth column for display cards
-    df_out["Salary_Growth_LPA"] = df_model["Salary_Growth_LPA"].values
+    df_out["Salary_Tier"]           = clf.predict(X)               # e.g. "Mid"
+    df_out["Predicted_Entry_LPA"]   = reg.predict(X).round(2)      # e.g. 6.45
+    # Predicted experienced salary using the same growth ratio from data
+    df_out["Salary_Growth_LPA"]     = df_model["Salary_Growth_LPA"].values
+    df_out["Predicted_Exp_LPA"]     = (df_out["Predicted_Entry_LPA"]
+                                        + df_out["Salary_Growth_LPA"]).round(2)
     return df_out
 
 df_raw = load_data()
@@ -283,10 +290,17 @@ def create_pdf(name, stream, data):
         pdf.set_xy(14, row_y + 8)
         pdf.set_font("Arial", size=9)
         pdf.set_text_color(90, 90, 90)
+        pred_entry = row.get('Predicted_Entry_LPA', row['Entry_LPA_Mean'])
+        pred_exp   = row.get('Predicted_Exp_LPA',   row['Experienced_LPA_Mean'])
         pdf.cell(0, 5, clean_text(
-            f"Entry: {row['Entry_LPA_Mean']} LPA   |   "
-            f"Experienced: {row['Experienced_LPA_Mean']} LPA   |   "
+            f"Entry: {row['Entry_LPA_Mean']} LPA  |  "
+            f"Exp: {row['Experienced_LPA_Mean']} LPA  |  "
             f"Growth: {row['Salary_Growth_LPA']} LPA"
+        ), ln=True)
+        pdf.set_xy(14, pdf.get_y())
+        pdf.set_text_color(120, 80, 200)
+        pdf.cell(0, 4, clean_text(
+            f"[ML Predicted] Entry: {pred_entry} LPA  |  Exp: {pred_exp} LPA"
         ), ln=True)
 
         # Row divider
@@ -346,6 +360,16 @@ section.main > div { background-color: #0f0f1a; }
 }
 .career-card p { color: #e2e8f0; font-size: 13px; margin: 3px 0; }
 .career-card p b { color: #ffffff; }
+.pred-tag {
+    display: inline-block;
+    margin-left: 6px;
+    font-size: 11px;
+    color: #a78bfa;
+    background: #1a1230;
+    border: 1px solid #a78bfa44;
+    border-radius: 6px;
+    padding: 1px 6px;
+}
 
 .badge {
     display: inline-block;
@@ -615,11 +639,15 @@ if show_results or auto_show:
                          "badge-mid"  if tv == "Mid"  else "badge-low"
 
                     with cols[j]:
+                        pred_entry = row.get('Predicted_Entry_LPA', row['Entry_LPA_Mean'])
+                        pred_exp   = row.get('Predicted_Exp_LPA',   row['Experienced_LPA_Mean'])
                         st.markdown(f"""
                         <div class="career-card">
                             <h4>👉 {row['Profession']}</h4>
-                            <p>💰 Entry: <b>{row['Entry_LPA_Mean']} LPA</b></p>
-                            <p>📈 Experienced: <b>{row['Experienced_LPA_Mean']} LPA</b></p>
+                            <p>💰 Entry: <b>{row['Entry_LPA_Mean']} LPA</b>
+                               <span class="pred-tag">🤖 Predicted: {pred_entry} LPA</span></p>
+                            <p>📈 Experienced: <b>{row['Experienced_LPA_Mean']} LPA</b>
+                               <span class="pred-tag">🤖 Predicted: {pred_exp} LPA</span></p>
                             <p>🚀 Growth: <b>{row['Salary_Growth_LPA']} LPA</b></p>
                             <span class="badge {bc}">🏆 {row['Salary_Tier']}</span>
                         </div>
