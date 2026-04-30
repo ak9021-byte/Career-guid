@@ -1,0 +1,618 @@
+Category,Profession,Entry_LPA_Mean,Experienced_LPA_Mean,Salary_Growth_LPA,Salary_Growth_Ratio,Salary_Tier
+Arts & Humanities,BA History,3.75,10.0,6.25,2.67,Low
+Arts & Humanities,BA Political Science,4.0,11.5,7.5,2.88,Mid
+Arts & Humanities,BA Sociology,3.75,9.25,5.5,2.47,Low
+Arts & Humanities,BA Philosophy,3.65,8.5,4.85,2.33,Low
+Arts & Humanities,BA Geography,4.5,13.0,8.5,2.89,Mid
+Arts & Humanities,BA Economics,7.0,26.5,19.5,3.79,Mid
+Arts & Humanities,BA Anthropology,4.25,12.0,7.75,2.82,Mid
+Arts & Humanities,BA Public Administration,5.0,16.0,11.0,3.2,Mid
+Arts & Humanities,BA International Relations,6.5,21.5,15.0,3.31,Mid
+Arts & Humanities,BA Liberal Studies,6.0,19.5,13.5,3.25,Mid
+Arts & Humanities,MA (Arts / Social Science),5.25,14.0,8.75,2.67,Mid
+Arts & Humanities,PhD (Research & Academics),9.0,30.0,21.0,3.33,High
+Research & Policy,Think Tank Researcher,7.5,21.5,14.0,2.87,Mid
+Research & Policy,Policy Research Associate,8.5,25.0,16.5,2.94,High
+Law,Advocate,4.5,27.5,23.0,6.11,Mid
+Law,Corporate Lawyer,14.0,57.5,43.5,4.11,High
+Law,Criminal Lawyer,6.0,35.0,29.0,5.83,Mid
+Law,Civil Lawyer,5.25,31.5,26.25,6.0,Mid
+Law,Legal Advisor,8.0,22.5,14.5,2.81,Mid
+Law,Legal Analyst,6.75,17.0,10.25,2.52,Mid
+Law,Compliance Officer,9.75,33.5,23.75,3.44,High
+Law,Company Secretary (CS),8.25,29.0,20.75,3.52,High
+Law,Judicial Services (Judge),11.5,28.5,17.0,2.48,High
+Law,Legal Content Writer,4.75,12.0,7.25,2.53,Mid
+Law,Legal Researcher,6.0,14.5,8.5,2.42,Mid
+Education,School Teacher,4.25,9.5,5.25,2.24,Mid
+Education,College Professor,9.25,26.5,17.25,2.86,High
+Education,Online Tutor,5.0,17.5,12.5,3.5,Mid
+Education,Education Counselor,4.75,12.5,7.75,2.63,Mid
+Education,Academic Content Developer,5.5,15.5,10.0,2.82,Mid
+Education,Curriculum Designer,7.0,20.5,13.5,2.93,Mid
+Education,Instructional Designer,8.25,25.0,16.75,3.03,High
+Education,Corporate Trainer,7.5,22.5,15.0,3.0,Mid
+Education,Soft Skills Trainer,6.0,18.0,12.0,3.0,Mid
+Education,Government Teacher (TET),6.0,12.5,6.5,2.08,Mid
+Psychology,Counseling Psychologist,4.75,16.0,11.25,3.37,Mid
+Psychology,Clinical Psychologist,6.0,22.5,16.5,3.75,Mid
+Psychology,School Counselor,4.0,11.0,7.0,2.75,Mid
+Psychology,Career Counselor,5.0,15.0,10.0,3.0,Mid
+Psychology,Child Psychologist,5.5,18.5,13.0,3.36,Mid
+Psychology,Sports Psychologist,7.0,25.0,18.0,3.57,Mid
+Psychology,Organizational Psychologist,9.5,33.5,24.0,3.53,High
+Psychology,Behavioral Therapist,5.5,20.0,14.5,3.64,Mid
+Psychology,Mental Health Coach,4.5,21.0,16.5,4.67,Mid
+Psychology,Life Coach,6.5,40.0,33.5,6.15,Mid
+Media & Comm,Journalist / Reporter,4.25,17.5,13.25,4.12,Mid
+Media & Comm,News Anchor,7.5,40.0,32.5,5.33,Mid
+Media & Comm,Content Producer,6.25,20.0,13.75,3.2,Mid
+Media & Comm,Script Writer,5.75,25.0,19.25,4.35,Mid
+Media & Comm,Copywriter,6.0,22.0,16.0,3.67,Mid
+Media & Comm,PR Executive,5.25,18.5,13.25,3.52,Mid
+Media & Comm,Corporate Comm. Manager,11.0,40.0,29.0,3.64,High
+Media & Comm,Media Planner,6.75,23.5,16.75,3.48,Mid
+Media & Comm,RJ / Podcast Host,4.5,20.0,15.5,4.44,Mid
+Design & Art,Fine Artist / Painter,3.5,14.0,10.5,4.0,Low
+Design & Art,Sculptor,4.0,17.5,13.5,4.38,Mid
+Design & Art,Illustrator / Cartoonist,5.25,16.0,10.75,3.05,Mid
+Design & Art,Graphic Designer,5.0,16.0,11.0,3.2,Mid
+Design & Art,Motion Graphics Designer,7.0,22.5,15.5,3.21,Mid
+Design & Art,UI Designer,8.5,32.5,24.0,3.82,High
+Design & Art,UX Researcher,11.0,40.0,29.0,3.64,High
+Design & Art,Game / Concept Artist,7.75,29.0,21.25,3.74,Mid
+Fashion & Luxury,Fashion Designer,6.0,30.0,24.0,5.0,Mid
+Fashion & Luxury,Fashion Stylist,5.0,17.5,12.5,3.5,Mid
+Fashion & Luxury,Costume Designer,5.5,21.0,15.5,3.82,Mid
+Fashion & Luxury,Textile / Jewelry Designer,5.75,23.5,17.75,4.09,Mid
+Fashion & Luxury,Luxury Brand Manager,12.5,45.0,32.5,3.6,High
+Fashion & Luxury,Visual Merchandiser,5.5,17.0,11.5,3.09,Mid
+Performing Arts,Actor / Theatre Artist,6.0,15.0,9.0,2.5,Mid
+Performing Arts,Director / AD,5.5,20.0,14.5,3.64,Mid
+Performing Arts,Screenwriter,7.0,45.0,38.0,6.43,Mid
+Performing Arts,Editor / Cinematographer,6.75,32.5,25.75,4.81,Mid
+Performing Arts,Casting Director,6.0,23.5,17.5,3.92,Mid
+Marketing,Digital / Growth Marketer,7.0,31.5,24.5,4.5,Mid
+Marketing,SEO Specialist,5.0,16.0,11.0,3.2,Mid
+Marketing,Social Media Strategist,5.75,20.0,14.25,3.48,Mid
+Marketing,UX Writer,8.0,26.5,18.5,3.31,Mid
+Languages,Translator / Interpreter,6.0,18.5,12.5,3.08,Mid
+Languages,Language Trainer,5.0,14.0,9.0,2.8,Mid
+Languages,International BPO,4.75,12.0,7.25,2.53,Mid
+Languages,Embassy Staff,9.0,25.0,16.0,2.78,High
+Travel & Events,Hotel Manager,6.25,25.0,18.75,4.0,Mid
+Travel & Events,Cabin Crew,8.0,17.0,9.0,2.12,Mid
+Travel & Events,Travel Consultant,4.25,11.5,7.25,2.71,Mid
+Travel & Events,Event/Wedding Planner,5.25,26.0,20.75,4.95,Mid
+Sports,Sports Manager / Analyst,7.0,25.0,18.0,3.57,Mid
+Sports,Fitness / Yoga Trainer,5.0,20.0,15.0,4.0,Mid
+Sports,Sports Journalist,4.75,16.0,11.25,3.37,Mid
+Business/Corp,HR / Talent Acquisition,6.25,25.0,18.75,4.0,Mid
+Business/Corp,L&D Executive,7.0,24.0,17.0,3.43,Mid
+Business/Corp,Business Analyst,10.0,35.0,25.0,3.5,High
+Business/Corp,Management Consultant,17.0,35.0,18.0,2.06,High
+Government,IAS / IPS / IFS,11.0,27.5,16.5,2.5,High
+Government,State PSC,8.0,20.0,12.0,2.5,Mid
+Government,SSC / Banking,7.25,16.0,8.75,2.21,Mid
+Government,Defense (CDS),11.5,30.0,18.5,2.61,High
+Independent,Freelance Writer / Designer,5.5,26.0,20.5,4.73,Mid
+Independent,Consultancy Business,15.0,40.0,25.0,2.67,High
+Edtech/Studio,EdTech/Design Studio Owner,18.5,50.0,31.5,2.7,High
+Specialized,UX Researcher,11.75,45.0,33.25,3.83,High
+Specialized,Behavioral Scientist,12.5,40.0,27.5,3.2,High
+Specialized,Public Policy Analyst,10.25,32.5,22.25,3.17,High
+Specialized,ESG Analyst,11.0,40.0,29.0,3.64,High
+Specialized,Sustainability Analyst,10.5,36.0,25.5,3.43,High
+Specialized,Ethics / D&I Manager,13.0,42.5,29.5,3.27,High
+Academic,Academic Content Developer,6.0,17.0,11.0,2.83,Mid
+Professional Finance,Chartered Accountant (CA),12.0,25.0,13.0,2.08,High
+Professional Finance,Company Secretary (CS),8.25,29.0,20.75,3.52,High
+Professional Finance,Cost & Management Accountant (CMA),7.5,25.0,17.5,3.33,Mid
+Finance Analysis,Financial Analyst / CFA,11.0,38.5,27.5,3.5,High
+Finance Analysis,Actuarial Science,14.0,60.0,46.0,4.29,High
+General Commerce,B.Com / BBA Graduate,4.75,13.5,8.75,2.84,Mid
+Finance Analysis,BA Economics / Business Econ,7.25,29.0,21.75,4.0,Mid
+Law,Integrated LLB (Law),10.0,38.5,28.5,3.85,High
+Banking,Bank PO / Clerk,6.75,16.0,9.25,2.37,Mid
+Insurance,Insurance / IRDA Careers,5.5,18.5,13.0,3.36,Mid
+Wealth Mgmt,Financial Planner / Wealth Manager,8.0,31.5,23.5,3.94,Mid
+Marketing,Digital Marketing Specialist,6.5,25.0,18.5,3.85,Mid
+Tech Design,UX/UI Design,9.5,40.0,30.5,4.21,High
+E-Commerce,E-Commerce / Dropshipping,5.0,25.0,20.0,5.0,Mid
+Creative Tech,Animation / VFX / Gaming,6.75,31.5,24.75,4.67,Mid
+Travel/Service,Event Management,5.25,23.5,18.25,4.48,Mid
+Travel/Service,Aviation (Air Hostess / Ground),8.0,18.5,10.5,2.31,Mid
+Travel/Service,Commercial Pilot,21.5,50.0,28.5,2.33,High
+Travel/Service,Hospitality / Hotel Management,5.75,27.5,21.75,4.78,Mid
+Data & Analytics,Data Analytics,10.0,36.0,26.0,3.6,High
+Data & Analytics,Business Analytics,11.0,42.5,31.5,3.86,High
+Fintech,FinTech Specialist,14.0,57.5,43.5,4.11,High
+Accounting,Accounting Software Specialist,6.0,17.0,11.0,2.83,Mid
+Risk Mgmt,Risk Analyst / Credit Analyst,10.25,36.0,25.75,3.51,High
+Govt / Civil,UPSC / Civil Services,11.0,27.5,16.5,2.5,High
+Govt / Civil,SSC / CGL,7.25,17.0,9.75,2.34,Mid
+Regulatory,RBI / SEBI / NABARD,17.5,42.5,25.0,2.43,High
+Govt / Defense,Defense Accounts / Finance,9.5,24.0,14.5,2.53,High
+Global Finance,ACCA (International),9.5,32.5,23.0,3.42,High
+Global Finance,CFA (International),14.0,35.0,21.0,2.5,High
+Wealth Mgmt,Certified Financial Planner (CFP),7.25,25.0,17.75,3.45,Mid
+Global Trade,International Business / Trade,9.5,37.5,28.0,3.95,High
+Investment,Stock Trading / Investment Advisor,5.0,25.0,20.0,5.0,Mid
+Web3 / Crypto,Cryptocurrency / Blockchain Analyst,15.0,40.0,25.0,2.67,High
+Gig Economy,Dropshipping / Print-on-Demand,3.0,20.0,17.0,6.67,Low
+Marketing,Social Media Management,5.5,20.0,14.5,3.64,Mid
+Product Mgmt,FinTech Product Manager,20.0,40.0,20.0,2.0,High
+Data & Analytics,Business Intelligence Analyst,12.0,46.5,34.5,3.88,High
+Ai Finance,AI & Machine Learning for Finance,18.0,50.0,32.0,2.78,High
+Fintech,E-wallet & Payment Analyst,11.0,40.0,29.0,3.64,High
+Media & Comm,Journalism / Mass Comm,4.75,21.0,16.25,4.42,Mid
+Media & Comm,Public Relations (PR),6.0,25.0,19.0,4.17,Mid
+Marketing,Copywriting / Content Strategy,7.0,31.5,24.5,4.5,Mid
+Health/Wellness,Nutritionist / Diet Consultant,5.0,17.5,12.5,3.5,Mid
+Health/Wellness,Fitness / Personal Trainer,5.5,26.0,20.5,4.73,Mid
+Fashion,Lifestyle / Fashion Consultant,5.75,25.0,19.25,4.35,Mid
+Specialized,Sustainability / ESG Analyst,11.75,44.0,32.25,3.74,High
+Business,Social Entrepreneurship,7.5,35.0,27.5,4.67,Mid
+Finance Analysis,Renewable Energy / Green Finance,12.5,50.0,37.5,4.0,High
+Remote Work,Virtual Assistant,4.5,11.5,7.0,2.56,Mid
+Remote Work,Freelance Accounting / Bookkeeping,6.0,21.0,15.0,3.5,Mid
+Design & Art,Graphic Design / UI Assets Creator,6.25,27.5,21.25,4.4,Mid
+Education,Online Tutoring / Coaching,8.0,20.0,12.0,2.5,Mid
+E-Commerce,E-Commerce Entrepreneurship,5.0,25.0,20.0,5.0,Mid
+Modern Finance,FinTech Specialist,14.0,57.5,43.5,4.11,High
+Medical,MBBS (Doctor),12.25,45.0,32.75,3.67,High
+Medical,BDS (Dentistry),5.25,20.0,14.75,3.81,Mid
+Medical,BAMS (Ayurveda),5.75,16.0,10.25,2.78,Mid
+Medical,BHMS (Homeopathy),5.0,13.5,8.5,2.7,Mid
+Medical,BPT (Physiotherapy),4.75,18.5,13.75,3.89,Mid
+Medical,BSc Nursing,4.25,11.5,7.25,2.71,Mid
+Medical,BPharm (Pharmacy),5.0,18.5,13.5,3.7,Mid
+Life Sciences,BSc Biotech / Microbiology,4.25,16.0,11.75,3.76,Mid
+Allied Health,Occupational Therapy,5.75,18.0,12.25,3.13,Mid
+Allied Health,Radiology / Imaging Tech,5.75,19.0,13.25,3.3,Mid
+Allied Health,Clinical Research,7.0,31.5,24.5,4.5,Mid
+Allied Health,Medical Lab Technology (MLT),4.0,11.0,7.0,2.75,Mid
+Health/Wellness,Dietician / Nutritionist,4.75,16.0,11.25,3.37,Mid
+Medical,Paramedical (Anesthesia/Optometry),5.0,13.5,8.5,2.7,Mid
+Engineering,B.Tech / BE (Core Branches),7.0,25.0,18.0,3.57,Mid
+Design,B.Arch (Architecture),6.25,26.5,20.25,4.24,Mid
+Design,B.Des (Product/Industrial),9.25,40.0,30.75,4.32,High
+It & Tech,B.Sc Computer Science / IT,5.75,20.0,14.25,3.48,Mid
+Technical,Diploma (Polytechnic),3.5,11.0,7.5,3.14,Low
+Engineering,Marine Engineering,15.0,62.5,47.5,4.17,High
+Engineering,Aeronautical / Aerospace Engg,11.5,52.5,41.0,4.57,High
+Engineering,Mechatronics / Robotics,10.25,42.5,32.25,4.15,High
+Engineering,Renewable / Environmental Engg,8.75,32.5,23.75,3.71,High
+It & Tech,Data Science / AI / ML Pathways,16.0,40.0,24.0,2.5,High
+Pure Science,B.Sc (Pure Sciences),4.25,13.0,8.75,3.06,Mid
+Pure Science,Integrated M.Sc / Research,7.0,25.0,18.0,3.57,Mid
+Pure Science,Research Fellowships (Ph.D),6.5,18.5,12.0,2.85,Mid
+Pure Science,Astrophysics / Space Science,12.0,46.5,34.5,3.88,High
+Life Sciences,Biotech / Bioinformatics,7.25,29.0,21.75,4.0,Mid
+Specialized,Forensic Science,6.25,25.0,18.75,4.0,Mid
+Specialized,Nanotech / Material Science,10.25,36.0,25.75,3.51,High
+It & Tech,BCA / B.Sc IT,5.0,16.0,11.0,3.2,Mid
+It & Tech,Cybersecurity,12.25,60.0,47.75,4.9,High
+It & Tech,App / Software Dev,9.75,42.5,32.75,4.36,High
+Creative Tech,Game / VFX Artist,7.5,32.5,25.0,4.33,Mid
+It & Tech,Cloud / Big Data,13.5,62.5,49.0,4.63,High
+Creative Tech,UI/UX Design,10.5,44.0,33.5,4.19,High
+Creative Tech,Blockchain Developer,17.0,50.0,33.0,2.94,High
+Marketing,Digital Marketing (Analytics),7.0,29.0,22.0,4.14,Mid
+Design,Fashion / Textile Design,6.5,25.0,18.5,3.85,Mid
+Design,Interior Design,6.0,21.0,15.0,3.5,Mid
+Media,Film / Media Production,7.0,40.0,33.0,5.71,Mid
+Aviation,Commercial Pilot,24.0,60.0,36.0,2.5,High
+Aviation,Air Traffic Control,15.0,37.5,22.5,2.5,High
+Defense,NDA / CDS / Defense Research,11.5,40.0,28.5,3.48,High
+Aviation,Drone / UAV Tech,8.5,29.0,20.5,3.41,High
+Space,Space Research Scientist,12.5,52.5,40.0,4.2,High
+Finance,Actuarial Science,14.5,40.0,25.5,2.76,High
+Analytics,Statistics / Financial Modeling,11.0,45.0,34.0,4.09,High
+Analytics,Operations Research,12.0,50.0,38.0,4.17,High
+Law,Patent / IP Law,10.5,38.5,28.0,3.67,High
+Modern Tech,Quantum Computing,20.0,55.0,35.0,2.75,High
+Environment,Climate Change Research,10.5,40.0,29.5,3.81,High
+Environment,Oceanography / Marine Sciences,9.5,36.0,26.5,3.79,High
+Environment,Waste Management Control,6.25,20.0,13.75,3.2,Mid
+Agriculture,B.Sc / B.Tech Agriculture,5.5,18.5,13.0,3.36,Mid
+Agriculture,Agronomy & Soil Science,7.25,25.5,18.25,3.52,Mid
+Agriculture,Fisheries / Aquaculture,6.25,20.0,13.75,3.2,Mid
+Psychology,Clinical / Counseling Psych,5.75,21.0,15.25,3.65,Mid
+Psychology,Neuropsychology,10.5,40.0,29.5,3.81,High
+Psychology,Industrial / Org Psychology,9.5,36.0,26.5,3.79,High
+Pharma,Pharmacology / Toxicology,8.5,32.5,24.0,3.82,High
+Hospitality,Culinary Science / Food Tech,7.0,31.5,24.5,4.5,Mid
+Hospitality,Cruise Ship Hospitality,16.0,45.0,29.0,2.81,High
+Sports,Sports Therapy / Coaching,6.25,27.5,21.25,4.4,Mid
+Media,Science Journalism / Podcasting,6.25,23.5,17.25,3.76,Mid
+Media,VR/AR Content Creation,12.5,52.5,40.0,4.2,High
+Specialized,Scientific Illustration / 3D Print,7.25,31.5,24.25,4.34,Mid
+International,Global Environmental Policy,20.0,77.5,57.5,3.88,High
+Specialized,Occupational Therapy,5.5,18.0,12.5,3.27,Mid
+Specialized,Radiology / Imaging Technology,6.25,21.0,14.75,3.36,Mid
+Specialized,Clinical Research,7.0,29.0,22.0,4.14,Mid
+Specialized,Medical Lab Technology (MLT),4.25,11.5,7.25,2.71,Mid
+Engineering,Mechatronics / Robotics,10.0,42.5,32.5,4.25,High
+Engineering,Renewable / Environmental Engg,8.5,32.5,24.0,3.82,High
+Stem,Integrated M.Sc,7.5,25.5,18.0,3.4,Mid
+Stem,Research Fellowships,6.15,18.5,12.35,3.01,Mid
+Stem,Biotech / Genetics / Bioinformatics,7.25,30.0,22.75,4.14,Mid
+Stem,Nanotech / Material Science,10.5,37.0,26.5,3.52,High
+It & Tech,Game / VFX Artist,7.5,34.0,26.5,4.53,Mid
+It & Tech,Cloud / Big Data,13.75,65.0,51.25,4.73,High
+It & Tech,Blockchain,17.0,50.0,33.0,2.94,High
+It & Tech,Digital Marketing (Analytics),7.25,29.0,21.75,4.0,Mid
+Design,Interior Design,6.0,21.0,15.0,3.5,Mid
+Aviation,Air Traffic Control,15.0,41.5,26.5,2.77,High
+Aviation,Drone / UAV Tech,9.25,33.5,24.25,3.62,High
+Space,Space Research,14.0,60.0,46.0,4.29,High
+Analytics,Statistics / Data Analytics,12.5,52.5,40.0,4.2,High
+Analytics,Economics / Financial Modeling,11.75,46.5,34.75,3.96,High
+Analytics,Operations Research,12.5,52.5,40.0,4.2,High
+Law,Patent / IP Law,11.25,42.5,31.25,3.78,High
+Policy,Defense Research Policy,14.0,48.5,34.5,3.46,High
+Future Tech,Genetic Engineering,11.5,45.0,33.5,3.91,High
+Future Tech,Space Technology,14.0,60.0,46.0,4.29,High
+Future Tech,Renewable Energy,9.25,34.0,24.75,3.68,High
+Future Tech,Quantum Computing,22.0,60.0,38.0,2.73,High
+Future Tech,Biomedical Engineering,9.5,38.5,29.0,4.05,High
+Future Tech,Smart Materials / Nanotech,11.5,42.5,31.0,3.7,High
+Environment,Environmental Science & Sustainability,8.5,32.5,24.0,3.82,High
+Environment,Geology / Applied Geology,7.75,29.0,21.25,3.74,Mid
+Environment,Meteorology / Weather Forecasting,8.5,25.0,16.5,2.94,High
+Environment,Oceanography / Marine Sciences,10.0,36.0,26.0,3.6,High
+Environment,Climate Change Research & Consultancy,11.75,46.5,34.75,3.96,High
+Environment,Waste Management / Pollution Control,6.5,20.0,13.5,3.08,Mid
+Environment,Renewable Energy Technology,9.5,35.0,25.5,3.68,High
+Agriculture,B.Sc / B.Tech Agriculture / Horticulture,5.5,18.5,13.0,3.36,Mid
+Agriculture,Dairy Technology,6.5,23.5,17.0,3.62,Mid
+Agriculture,Agricultural Biotechnology,7.75,29.0,21.25,3.74,Mid
+Agriculture,Agronomy & Soil Science,7.0,25.5,18.5,3.64,Mid
+Agriculture,Agricultural Economics / Agribusiness,8.5,32.5,24.0,3.82,High
+Agriculture,Fisheries / Aquaculture Science,6.5,21.0,14.5,3.23,Mid
+Psychology,Neuropsychology / Cognitive Science,11.0,42.5,31.5,3.86,High
+Psychology,Child Development & Education,5.0,15.0,10.0,3.0,Mid
+Psychology,Forensic Psychology,7.25,29.0,21.75,4.0,Mid
+Pharma,Herbal / Natural Medicine,5.75,18.5,12.75,3.22,Mid
+Pharma,Drug Regulatory Affairs / Medical Writing,9.25,36.0,26.75,3.89,High
+Pharma,Biopharmaceutical & Biotech,10.0,40.0,30.0,4.0,High
+Hospitality,Culinary Science / Food Tech,7.25,31.5,24.25,4.34,Mid
+Hospitality,Tourism & Travel Management,5.25,17.5,12.25,3.33,Mid
+Hospitality,Event Planning & Management,6.0,23.5,17.5,3.92,Mid
+Hospitality,Cruise Ship & Aviation Hospitality,17.0,47.5,30.5,2.79,High
+Hospitality,Eco-Tourism & Adventure,6.0,20.0,14.0,3.33,Mid
+Sports,Sports Science / Exercise Science,7.0,29.0,22.0,4.14,Mid
+Sports,Nutrition & Dietetics for Athletes,6.5,25.0,18.5,3.85,Mid
+Sports,Kinesiology / Biomechanics,8.5,32.5,24.0,3.82,High
+Sports,Coaching & Training Certifications,6.75,32.5,25.75,4.81,Mid
+Sports,Gym / Wellness Consultant,5.5,21.0,15.5,3.82,Mid
+Sports,Adventure Sports / Mountaineering,7.0,27.5,20.5,3.93,Mid
+Media,Science Animation / Explainer Videos,7.75,29.0,21.25,3.74,Mid
+Media,VR/AR Content Creation,12.5,52.5,40.0,4.2,High
+Media,Digital Content Analytics,8.5,32.5,24.0,3.82,High
+Design,Scientific Illustration / Visualization,7.25,29.0,21.75,4.0,Mid
+Design,Medical / Scientific Animation,8.5,33.5,25.0,3.94,High
+Design,3D Printing & Rapid Prototyping,10.0,40.0,30.0,4.0,High
+Industrial,Electrician,3.2,8.0,4.8,2.5,Low
+Industrial,Electronics Technician,3.65,9.5,5.85,2.6,Low
+Industrial,Instrumentation Technician,4.5,12.0,7.5,2.67,Mid
+Industrial,CNC Machine Operator,4.0,11.0,7.0,2.75,Mid
+Industrial,Industrial Maintenance Technician,4.75,14.0,9.25,2.95,Mid
+Industrial,Mechatronics Technician,6.0,17.0,11.0,2.83,Mid
+Industrial,Automation Technician,5.5,15.5,10.0,2.82,Mid
+Industrial,Robotics Technician,6.75,19.5,12.75,2.89,Mid
+Energy,Solar Power Technician,4.0,11.5,7.5,2.88,Mid
+Energy,Wind Energy Technician,4.5,12.5,8.0,2.78,Mid
+Automotive,Automobile Service Technician,3.5,9.5,6.0,2.71,Low
+Automotive,EV Technician,6.0,17.0,11.0,2.83,Mid
+Automotive,2W / 3W Mechanic,2.75,7.0,4.25,2.55,Low
+Automotive,Auto Body Repair Technician,3.8,10.25,6.45,2.7,Low
+Automotive,Auto Painting Specialist,4.25,11.5,7.25,2.71,Mid
+Automotive,Vehicle Diagnostics Technician,5.25,14.0,8.75,2.67,Mid
+Automotive,Fleet Maintenance Technician,4.75,12.5,7.75,2.63,Mid
+Construction,Civil Construction Supervisor,5.5,15.0,9.5,2.73,Mid
+Construction,Survey Technician,4.25,11.5,7.25,2.71,Mid
+Construction,Draftsman (Civil/Arch),4.75,13.5,8.75,2.84,Mid
+Construction,Plumbing Technician,3.3,8.75,5.45,2.65,Low
+Construction,Welding Technician,4.25,11.5,7.25,2.71,Mid
+Construction,Steel Fixer,3.0,7.25,4.25,2.42,Low
+Construction,Equipment Operator,5.0,12.5,7.5,2.5,Mid
+Construction,Interior Fit-Out Technician,4.25,11.5,7.25,2.71,Mid
+It & Tech,Computer Hardware Technician,3.65,9.5,5.85,2.6,Low
+It & Tech,Network Support Technician,4.75,12.5,7.75,2.63,Mid
+It & Tech,Cybersecurity Technician,8.0,26.5,18.5,3.31,Mid
+It & Tech,Data Entry & Ops Specialist,3.2,8.0,4.8,2.5,Low
+It & Tech,Cloud Support Associate,7.5,26.5,19.0,3.53,Mid
+It & Tech,Web Support Technician,5.0,14.0,9.0,2.8,Mid
+It & Tech,UI/UX Support Designer,7.0,23.0,16.0,3.29,Mid
+It & Tech,AI Tools Operator,6.25,21.0,14.75,3.36,Mid
+It & Tech,Low-Code Developer,7.75,26.5,18.75,3.42,Mid
+Creative,Graphic Design Technician,4.75,14.0,9.25,2.95,Mid
+Creative,Video Editing Technician,5.75,18.5,12.75,3.22,Mid
+Creative,Motion Graphics Assistant,6.5,21.0,14.5,3.23,Mid
+Creative,Photography Technician,4.5,16.0,11.5,3.56,Mid
+Creative,Sound Engineering Assistant,5.5,18.0,12.5,3.27,Mid
+Creative,Animation Technician,6.25,22.5,16.25,3.6,Mid
+Creative,Game Asset Designer,7.75,29.0,21.25,3.74,Mid
+Creative,AR/VR Content Technician,9.5,40.0,30.5,4.21,High
+Healthcare,Medical Lab Technician,4.25,11.5,7.25,2.71,Mid
+Healthcare,Radiology Technician,5.0,13.5,8.5,2.7,Mid
+Healthcare,OT Technician,4.75,12.5,7.75,2.63,Mid
+Healthcare,Dialysis Technician,5.15,14.0,8.85,2.72,Mid
+Healthcare,EMT,4.25,11.0,6.75,2.59,Mid
+Healthcare,Pharmacy Assistant,3.8,9.5,5.7,2.5,Low
+Healthcare,Dental Technician,4.5,11.75,7.25,2.61,Mid
+Healthcare,Hospital Admin Assistant,4.75,12.5,7.75,2.63,Mid
+Hospitality,Hotel Ops Assistant,3.65,10.25,6.6,2.81,Low
+Hospitality,Food Production Technician,5.0,15.0,10.0,3.0,Mid
+Hospitality,Bakery Technician,4.25,12.5,8.25,2.94,Mid
+Hospitality,Housekeeping Supervisor,4.75,12.5,7.75,2.63,Mid
+Hospitality,Front Office Exec,4.5,11.75,7.25,2.61,Mid
+Hospitality,Cruise Service Asst.,12.5,37.5,25.0,3.0,High
+Aviation,Airport Ground Staff,5.75,14.0,8.25,2.43,Mid
+Aviation,Travel Ops Exec,4.75,12.5,7.75,2.63,Mid
+Wellness,Cosmetology Pro,5.25,18.5,13.25,3.52,Mid
+Wellness,Hair Styling Tech,4.75,16.0,11.25,3.37,Mid
+Wellness,Makeup Artist,3.0,30.0,27.0,10.0,Low
+Wellness,Nail Art Tech,3.6,10.5,6.9,2.92,Low
+Wellness,Spa Therapist,4.5,11.5,7.0,2.56,Mid
+Wellness,Yoga & Fitness Trainer,6.25,23.5,17.25,3.76,Mid
+Wellness,Nutrition Assistant,4.25,11.0,6.75,2.59,Mid
+Logistics,Warehouse Exec,4.75,12.5,7.75,2.63,Mid
+Logistics,Logistics Coordinator,5.75,15.5,9.75,2.7,Mid
+Logistics,Inventory Technician,4.25,11.5,7.25,2.71,Mid
+Logistics,Supply Chain Asst.,5.15,14.0,8.85,2.72,Mid
+Retail,Retail Store Manager,6.75,21.0,14.25,3.11,Mid
+E-Commerce,E-commerce Ops Exec,5.75,17.0,11.25,2.96,Mid
+Agriculture,Organic Farming Technician,4.0,11.0,7.0,2.75,Mid
+Agriculture,Greenhouse Technician,4.35,11.75,7.4,2.7,Mid
+Agriculture,Food Processing Technician,5.0,15.0,10.0,3.0,Mid
+Agriculture,Cold Storage Technician,4.25,11.0,6.75,2.59,Mid
+Agriculture,Dairy Processing Technician,5.0,14.0,9.0,2.8,Mid
+Agriculture,Fisheries Technician,4.5,12.5,8.0,2.78,Mid
+Environment,Waste Management Technician,4.0,11.0,7.0,2.75,Mid
+Environment,Composting & Biofertilizer Tech,3.65,9.75,6.1,2.67,Low
+Agriculture,Irrigation System Technician,4.25,11.75,7.5,2.76,Mid
+Agriculture,Agri-Equipment Technician,4.75,12.5,7.75,2.63,Mid
+Agriculture,Seed Processing Technician,4.5,12.0,7.5,2.67,Mid
+Agriculture,Soil Testing Technician,5.0,14.0,9.0,2.8,Mid
+Safety,Fire & Safety Technician,5.0,14.0,9.0,2.8,Mid
+Safety,Industrial Safety Officer,8.75,26.5,17.75,3.03,High
+Safety,CCTV & Surveillance Tech,3.8,9.5,5.7,2.5,Low
+Safety,Disaster Management Tech,6.25,17.0,10.75,2.72,Mid
+Safety,Occupational Health Assistant,5.5,15.5,10.0,2.82,Mid
+Safety,Industrial Hygiene Technician,6.0,17.0,11.0,2.83,Mid
+Aviation,Drone Technician,7.25,21.5,14.25,2.97,Mid
+Aviation,Drone Survey Operator,8.0,26.5,18.5,3.31,Mid
+Tech,3D Printing Technician,6.5,21.0,14.5,3.23,Mid
+Tech,Additive Manufacturing Asst.,7.0,22.5,15.5,3.21,Mid
+Tech,Smart City Technician,7.5,24.0,16.5,3.2,Mid
+Tech,IoT Device Technician,8.5,29.0,20.5,3.41,High
+Environment,Sustainability Technician,7.0,22.5,15.5,3.21,Mid
+Environment,Climate Tech Ops Assistant,8.5,28.0,19.5,3.29,High
+Business,Digital Service Provider,8.25,40.0,31.75,4.85,High
+Manufacturing,Tool & Die Maker,5.0,15.0,10.0,3.0,Mid
+Manufacturing,Mold Design Technician,6.25,21.0,14.75,3.36,Mid
+Manufacturing,Quality Control / NDT Tech,5.75,18.0,12.25,3.13,Mid
+Manufacturing,Metrology Technician,6.25,21.0,14.75,3.36,Mid
+Manufacturing,Lean Manufacturing Tech,8.0,26.5,18.5,3.31,Mid
+Manufacturing,Six Sigma Support Specialist,9.5,33.5,24.0,3.53,High
+Manufacturing,Production Planning Technician,6.25,21.0,14.75,3.36,Mid
+Energy,Power Plant Ops Technician,7.5,24.0,16.5,3.2,Mid
+Energy,Substation Technician,5.75,17.0,11.25,2.96,Mid
+Energy,HV Line Technician,6.5,19.5,13.0,3.0,Mid
+Energy,Energy Auditor (Skill),9.5,32.5,23.0,3.42,High
+Energy,Battery Technology Technician,8.75,28.0,19.25,3.2,High
+Energy,EV Charging Infra Technician,7.0,22.5,15.5,3.21,Mid
+Chemical,Chemical Plant Technician,6.25,21.0,14.75,3.36,Mid
+Chemical,Process Control Technician,7.0,22.5,15.5,3.21,Mid
+Chemical,Industrial Boiler Technician,6.5,20.0,13.5,3.08,Mid
+Chemical,Water Treatment Technician,5.0,14.0,9.0,2.8,Mid
+Chemical,ETP Operator,4.25,12.5,8.25,2.94,Mid
+Chemical,Paint & Coating Technician,5.0,15.0,10.0,3.0,Mid
+Electronics,Semiconductor Fab Technician,11.0,40.0,29.0,3.64,High
+Electronics,PCB Design & Assembly Tech,6.5,21.0,14.5,3.23,Mid
+Electronics,Embedded Systems Technician,9.25,32.5,23.25,3.51,High
+Electronics,VLSI Support Technician,13.0,47.5,34.5,3.65,High
+Electronics,Microelectronics Assembly,8.5,29.0,20.5,3.41,High
+Transport,Railway Signal Technician,7.0,21.5,14.5,3.07,Mid
+Transport,Track Maintenance Technician,4.75,12.5,7.75,2.63,Mid
+Transport,Rolling Stock Maint. Tech,7.5,24.0,16.5,3.2,Mid
+Transport,Aircraft Maint Support Tech,8.75,28.0,19.25,3.2,High
+Transport,Ground Handling Equip Tech,6.5,20.0,13.5,3.08,Mid
+Transport,Metro Rail Ops Assistant,7.0,22.5,15.5,3.21,Mid
+Aerospace,Satellite Assembly Technician,15.0,60.0,45.0,4.0,High
+Aerospace,Aerospace Fabrication Tech,11.0,40.0,29.0,3.64,High
+Aerospace,Avionics Support Technician,13.0,47.5,34.5,3.65,High
+Aerospace,Defense Equipment Maint Tech,12.0,44.0,32.0,3.67,High
+Aerospace,Radar Systems Technician,14.0,51.0,37.0,3.64,High
+Medical,Biomedical Equipment Technician,7.75,26.5,18.75,3.42,Mid
+Medical,Ventilator Technician,7.25,23.0,15.75,3.17,Mid
+Medical,Medical Imaging Equip Tech,8.5,30.0,21.5,3.53,High
+Medical,Sterilization / CSSD Tech,5.0,14.0,9.0,2.8,Mid
+Medical,Prosthetics & Orthotics Tech,7.25,25.5,18.25,3.52,Mid
+Pharma,Bioprocess Technician,8.75,32.5,23.75,3.71,High
+Pharma,Pharma Manufacturing Tech,6.5,21.0,14.5,3.23,Mid
+Pharma,Vaccine Production Tech,8.5,29.0,20.5,3.41,High
+Pharma,QA (Pharma) Assistant,5.75,18.0,12.25,3.13,Mid
+Pharma,Clinical Research Support Tech,7.25,24.0,16.75,3.31,Mid
+Mining,Mining Technician,7.25,25.5,18.25,3.52,Mid
+Mining,Blasting Assistant,8.5,32.5,24.0,3.82,High
+Mining,Mineral Processing Technician,7.75,28.0,20.25,3.61,Mid
+Mining,Geology Field Technician,6.5,22.5,16.0,3.46,Mid
+Mining,Quarry Operations Supervisor,7.25,25.5,18.25,3.52,Mid
+Marine,Marine Engine Technician,16.0,62.5,46.5,3.91,High
+Marine,Ship Electrical Technician,14.0,52.5,38.5,3.75,High
+Marine,Port Operations Assistant,9.25,32.5,23.25,3.51,High
+Marine,Offshore Rig Support Technician,20.0,50.0,30.0,2.5,High
+Design,Fashion Design,6.0,30.0,24.0,5.0,Mid
+Design,Interior Design,5.5,23.5,18.0,4.27,Mid
+Creative,Animation & Multimedia,6.25,27.5,21.25,4.4,Mid
+Creative,Graphic Design,5.0,16.0,11.0,3.2,Mid
+Creative,Game Design,8.5,35.0,26.5,4.12,High
+Service Engg,Hotel & Hospitality Engineering,6.25,22.0,15.75,3.52,Mid
+Aviation,Aviation & Aeronautics,11.5,52.5,41.0,4.57,High
+Tech,Robotics & Automation,10.0,42.5,32.5,4.25,High
+Tech,Drone Technology & UAV,9.25,32.5,23.25,3.51,High
+Healthcare,Nursing,4.25,11.5,7.25,2.71,Mid
+Healthcare,Physiotherapy,5.0,18.5,13.5,3.7,Mid
+Healthcare,Optometry,4.4,13.5,9.1,3.07,Mid
+Healthcare,Occupational Therapy,6.25,18.5,12.25,2.96,Mid
+Healthcare,Radiology / Imaging,5.75,19.0,13.25,3.3,Mid
+Defense,Army / Navy / Air Force,12.0,42.5,30.5,3.54,High
+Defense,Paramilitary Forces,7.5,21.5,14.0,2.87,Mid
+Defense,Intelligence Services,10.5,32.5,22.0,3.1,High
+Tech,Cybersecurity,12.25,62.5,50.25,5.1,High
+Tech,AI / ML (Foundation),14.0,40.0,26.0,2.86,High
+Tech,Data Analytics,10.0,36.0,26.0,3.6,High
+Tech,Cloud & DevOps,13.75,65.0,51.25,4.73,High
+Aviation,Commercial Pilot,26.5,70.0,43.5,2.64,High
+Aviation,Air Traffic Control,15.0,41.5,26.5,2.77,High
+Aviation,Aircraft Maintenance,8.75,29.0,20.25,3.31,High
+Aviation,Cabin Crew,8.0,18.5,10.5,2.31,Mid
+Business,Event Management,5.5,23.5,18.0,4.27,Mid
+Marketing,Digital Marketing,6.75,27.5,20.75,4.07,Mid
+Service,Hotel Management,6.0,27.5,21.5,4.58,Mid
+Service,Travel & Tourism,5.0,16.0,11.0,3.2,Mid
+Service,Cruise Mgmt,14.0,40.0,26.0,2.86,High
+Law,BA LLB / LLB,9.25,38.5,29.25,4.16,High
+Govt,Civil Services,11.0,27.5,16.5,2.5,High
+Media,Mass Communication,5.75,21.0,15.25,3.65,Mid
+Media,Digital Media,6.5,25.0,18.5,3.85,Mid
+Media,Film / TV / Radio,7.0,45.0,38.0,6.43,Mid
+Law,Corporate Law (Foundation),13.0,60.0,47.0,4.62,High
+Law,Intellectual Property Rights,11.25,42.5,31.25,3.78,High
+Law,Cyber Law & Compliance,12.0,46.5,34.5,3.88,High
+Finance,Actuarial Science (Foundation),14.5,40.0,25.5,2.76,High
+Finance,Risk Mgmt & Insurance Analytics,11.0,42.5,31.5,3.86,High
+Finance,FinTech & Blockchain,17.0,50.0,33.0,2.94,High
+Env,Environmental Management,9.25,34.0,24.75,3.68,High
+Env,Forestry & Wildlife,6.25,20.0,13.75,3.2,Mid
+Tech,GIS / Geospatial Tech,7.75,25.5,17.75,3.29,Mid
+Sports,Sports Management,7.25,31.5,24.25,4.34,Mid
+Sports,Sports Science,7.75,32.5,24.75,4.19,Mid
+Wellness,Yoga & Wellness,6.25,26.0,19.75,4.16,Mid
+Sports,Athletic Coaching,7.0,32.5,25.5,4.64,Mid
+Creative,Film Direction,10.0,25.0,15.0,2.5,High
+Creative,Music Production,7.25,50.0,42.75,6.9,Mid
+Creative,Theatre Arts,4.5,22.5,18.0,5.0,Mid
+Creative,Celebrity Mgmt,9.0,47.5,38.5,5.28,High
+Tech,Robotics (Alt Entry),7.75,29.0,21.25,3.74,Mid
+Tech,AI Foundation,12.5,60.0,47.5,4.8,High
+Tech,Smart Automation,9.25,36.0,26.75,3.89,High
+Logistics,Logistics & SCM,6.5,24.5,18.0,3.77,Mid
+Marine,Merchant Navy,17.0,35.0,18.0,2.06,High
+Marine,Cruise Management,14.0,42.5,28.5,3.04,High
+Space,Astronautical Foundation,16.0,75.0,59.0,4.69,High
+Space,Space Research,14.0,60.0,46.0,4.29,High
+Space,Astronomy Foundation,11.75,50.0,38.25,4.26,High
+Luxury,Luxury Brand Mgmt,12.5,52.5,40.0,4.2,High
+Luxury,Jewellery & Gemology,7.5,34.0,26.5,4.53,Mid
+Luxury,Fashion Merchandising,7.75,31.5,23.75,4.06,Mid
+Tech,VR / AR Design,12.5,55.0,42.5,4.4,High
+Tech,Game Dev & eSports,10.5,47.5,37.0,4.52,High
+Tech,UI / UX Design,11.25,47.5,36.25,4.22,High
+Govt,Diplomatic Services (Foundation),12.5,40.0,27.5,3.2,High
+Service,Int’l Hospitality,11.5,42.5,31.0,3.7,High
+Logistics,Int’l Trade & Logistics,10.0,38.5,28.5,3.85,High
+State Govt,Constable (General/Driver),4.5,10.0,5.5,2.22,Mid
+State Govt,Patwari / Talathi,4.1,9.25,5.15,2.26,Mid
+State Govt,LDC / Junior Assistant,3.65,8.5,4.85,2.33,Low
+State Govt,Forest Guard / Forester,4.1,9.75,5.65,2.38,Mid
+Education,Primary Teacher (PRT),5.75,13.0,7.25,2.26,Mid
+Judiciary,Court Clerk / Stenographer,4.75,11.0,6.25,2.32,Mid
+Healthcare,Lab Assistant / ANM (Nursing),4.35,10.25,5.9,2.36,Mid
+Transport,Bus Conductor,3.3,7.5,4.2,2.27,Low
+Agri/State,Agri-Supervisor,4.65,11.25,6.6,2.42,Mid
+Police/Excise,Excise / Jail Warder / Fireman,4.35,10.0,5.65,2.3,Mid
+State Govt,Home Guard,2.4,6.0,3.6,2.5,Low
+Revenue,Revenue Inspector / VDO,5.15,12.0,6.85,2.33,Mid
+Central Govt,Assistant Section Officer (ASO),7.5,18.0,10.5,2.4,Mid
+Admin/It,Data Entry Operator (DEO),3.55,8.25,4.7,2.32,Low
+Transport,Motor Vehicle Inspector (Jr),6.75,16.0,9.25,2.37,Mid
+Railway,Ticket Collector / Typist,4.75,11.25,6.5,2.37,Mid
+Education,Lab Attendant / Junior Librarian,3.65,8.75,5.1,2.4,Low
+Police/Excise,Sub-Inspector (Excise),7.25,16.0,8.75,2.21,Mid
+Engineering,Junior Engineer (Civil/Mech),7.75,19.5,11.75,2.52,Mid
+Banking,Junior Clerk / Associate,5.0,12.0,7.0,2.4,Mid
+State Govt,Anganwadi Supervisor,3.8,8.25,4.45,2.17,Low
+Municipal,Municipal Clerk / Tax Collector,4.25,9.75,5.5,2.29,Mid
+Sanitation,Sanitary Inspector,4.5,10.5,6.0,2.33,Mid
+Irrigation,Canal Patwari,4.1,9.0,4.9,2.2,Mid
+Civil Supplies,Supply Inspector (Jr),5.4,13.0,7.6,2.41,Mid
+Animal Hus.,Livestock Extension Officer,5.15,12.0,6.85,2.33,Mid
+Audit,Junior Auditor,6.0,14.5,8.5,2.42,Mid
+Technical,Wireless Operator,4.75,11.25,6.5,2.37,Mid
+Ssc,SSC LDC / JSA / DEO,4.35,10.0,5.65,2.3,Mid
+Ssc,GD Constable,4.5,10.0,5.5,2.22,Mid
+Ssc,Multi-Tasking Staff (MTS),3.35,7.5,4.15,2.24,Low
+Defense,Army/Navy/Air Force Officer,12.0,37.5,25.5,3.12,High
+Defense,Navy Sailor (SSR) / Airmen,5.25,12.0,6.75,2.29,Mid
+Defense,Army Soldier (GD/Tech),5.0,11.25,6.25,2.25,Mid
+Coast Guard,Navik (General Duty / DB),5.15,12.0,6.85,2.33,Mid
+Railway,Assistant Loco Pilot (ALP),6.75,17.0,10.25,2.52,Mid
+Railway,Group D Posts,3.2,7.5,4.3,2.34,Low
+Police,Delhi Police Constable,6.0,13.0,7.0,2.17,Mid
+Post,Gramin Dak Sevak (GDS),2.0,4.5,2.5,2.25,Low
+Intelligence,Security Assistant,6.0,14.5,8.5,2.42,Mid
+Police,Head Constable (Ministerial),5.4,13.0,7.6,2.41,Mid
+Police,State Police (UP/MP/Bihar/Raj),4.75,11.25,6.5,2.37,Mid
+Admin,Secretariat Assistant,6.75,16.0,9.25,2.37,Mid
+Judiciary,Court Peon / Attendant,3.0,7.0,4.0,2.33,Low
+Paramilitary,Tradesman (BSF/CISF/ITBP),4.25,9.75,5.5,2.29,Mid
+Paramilitary,CISF Fireman,4.75,11.25,6.5,2.37,Mid
+Technical,Technician-A / Technician-B,4.5,11.75,7.25,2.61,Mid
+Healthcare,Lab Technician (12th Base),4.1,9.75,5.65,2.38,Mid
+Postal,Mail Guard / Assistant,4.35,10.5,6.15,2.41,Mid
+Defense,Nursing Assistant (Army),5.25,12.75,7.5,2.43,Mid
+Judiciary,Process Server / Bailiff,3.65,8.25,4.6,2.26,Low
+Central Govt,Meter Reader / Supply Asst,3.4,7.5,4.1,2.21,Low
+Technical,Junior Technical Asst,5.5,14.0,8.5,2.55,Mid
+Technical,Substation / Power Operator,5.0,12.5,7.5,2.5,Mid
+Technical,Seed / Field Assistant (Agri),4.1,9.75,5.65,2.38,Mid
+State Govt,Junior Auditor / Secretariat,6.25,16.0,9.75,2.56,Mid
+Judiciary,Stenographer (Grade D),4.75,12.0,7.25,2.53,Mid
+State Govt,Gram Sevak / VDO,4.65,11.25,6.6,2.42,Mid
+Railway,Junior Clerk / Typist,4.35,10.0,5.65,2.3,Mid
+Technical,Junior Librarian (School/Dist),5.0,12.5,7.5,2.5,Mid
+Healthcare,Pharmacist Assistant,5.15,14.0,8.85,2.72,Mid
+Judiciary,Court Clerk / Junior Assistant,4.85,11.75,6.9,2.42,Mid
+State Govt,Revenue Inspector (Asst),5.5,14.0,8.5,2.55,Mid
+State Govt,Assistant Section Officer (State),7.5,19.5,12.0,2.6,Mid
+Defense,Coast Guard Navik DB,4.75,11.0,6.25,2.32,Mid
+Technical,Junior Technician / Operator,4.25,11.75,7.5,2.76,Mid
+Police,Haryana Police Constable,4.75,11.25,6.5,2.37,Mid
+Police,Rajasthan Police Constable,4.5,10.5,6.0,2.33,Mid
+Police,MP Police Constable,4.5,10.5,6.0,2.33,Mid
+Police,Bihar Police Constable,4.85,11.25,6.4,2.32,Mid
+State Govt,BSSC Inter Level Clerk,4.25,9.75,5.5,2.29,Mid
+State Govt,Rajasthan LDC/Jr. Assistant,4.5,10.5,6.0,2.33,Mid
+State Govt,MP Patwari / Clerk,4.35,9.75,5.4,2.24,Mid
+Sanitation,Junior Sanitary Inspector,4.25,10.5,6.25,2.47,Mid
+Technical,Lab Asst (Agri / School),3.9,9.0,5.1,2.31,Low
+Judiciary,Junior Assistant (Clerk-Court),4.75,12.0,7.25,2.53,Mid
+Ssc,SSC Selection Post (Matric/HS),5.0,12.5,7.5,2.5,Mid
+Technical,CCTV / Wireless Tech (Police),5.15,12.0,6.85,2.33,Mid
+Defense,Indian Navy Sailor (MR),4.5,10.0,5.5,2.22,Mid
+Defense,IAF Airmen (Group Y),5.25,12.0,6.75,2.29,Mid
+Defense,IAF Airmen (Group X-Tech),6.0,14.0,8.0,2.33,Mid
+Defense,Army Clerk / SKT,5.25,12.75,7.5,2.43,Mid
+Defense,Indian Army Soldier Technical,5.6,14.0,8.4,2.5,Mid
+Defense,ICG Navik GD,5.15,12.0,6.85,2.33,Mid
+Defense,ICG Yantrik (Diploma),6.0,15.5,9.5,2.58,Mid
+Railway,RPF Constable,4.75,11.25,6.5,2.37,Mid
+Railway,RRB Technician,5.0,12.5,7.5,2.5,Mid
+Railway,RRB Junior Associate,4.5,11.75,7.25,2.61,Mid
+Railway,RRB Office Assistant,4.25,10.5,6.25,2.47,Mid
+Banking,IBPS Clerk / RRB Assistant,5.4,14.0,8.6,2.59,Mid
+Banking,SBI Junior Associate,5.75,15.5,9.75,2.7,Mid
+State Govt,Secretariat Junior Clerk,4.75,12.0,7.25,2.53,Mid
+Judiciary,Court Stenographer (Grade C),6.25,14.5,8.25,2.32,Mid
+Judiciary,High Court Junior Asst,5.5,13.0,7.5,2.36,Mid
+Judiciary,District Court Clerk,4.75,11.25,6.5,2.37,Mid
+Judiciary,Court Typist / Reporter,5.15,12.75,7.6,2.48,Mid
+State Govt,JSSC LDC / Clerk,4.35,10.0,5.65,2.3,Mid
+State Govt,UKSSSC Junior Assistant,4.35,10.0,5.65,2.3,Mid
+State Govt,HSSC Clerk / Patwari,4.75,11.25,6.5,2.37,Mid
+State Govt,RSMSSB LDC / Junior Asst,4.5,10.5,6.0,2.33,Mid

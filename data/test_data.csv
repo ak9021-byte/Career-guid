@@ -1,0 +1,125 @@
+Category,Profession,Entry_LPA_Mean,Experienced_LPA_Mean,Salary_Growth_LPA,Salary_Growth_Ratio,Salary_Tier
+Specialized,Sustainability / ESG Analyst,11.75,44.0,32.25,3.74,High
+Hospitality,Tourism & Travel Management,5.25,17.5,12.25,3.33,Mid
+Stem,Biotech / Genetics / Bioinformatics,7.25,30.0,22.75,4.14,Mid
+Research & Policy,Think Tank Researcher,7.5,21.5,14.0,2.87,Mid
+Creative,Photography Technician,4.5,16.0,11.5,3.56,Mid
+Creative Tech,UI/UX Design,10.5,44.0,33.5,4.19,High
+It & Tech,Web Support Technician,5.0,14.0,9.0,2.8,Mid
+Wellness,Cosmetology Pro,5.25,18.5,13.25,3.52,Mid
+Mining,Mineral Processing Technician,7.75,28.0,20.25,3.61,Mid
+Automotive,Automobile Service Technician,3.5,9.5,6.0,2.71,Low
+Marketing,UX Writer,8.0,26.5,18.5,3.31,Mid
+Service,Travel & Tourism,5.0,16.0,11.0,3.2,Mid
+Healthcare,Dialysis Technician,5.15,14.0,8.85,2.72,Mid
+Independent,Freelance Writer / Designer,5.5,26.0,20.5,4.73,Mid
+Creative,Celebrity Mgmt,9.0,47.5,38.5,5.28,High
+Tech,VR / AR Design,12.5,55.0,42.5,4.4,High
+State Govt,UKSSSC Junior Assistant,4.35,10.0,5.65,2.3,Mid
+Education,Online Tutoring / Coaching,8.0,20.0,12.0,2.5,Mid
+Defense,Army/Navy/Air Force Officer,12.0,37.5,25.5,3.12,High
+Govt / Civil,UPSC / Civil Services,11.0,27.5,16.5,2.5,High
+Healthcare,Lab Technician (12th Base),4.1,9.75,5.65,2.38,Mid
+Analytics,Statistics / Financial Modeling,11.0,45.0,34.0,4.09,High
+Technical,Wireless Operator,4.75,11.25,6.5,2.37,Mid
+Research & Policy,Policy Research Associate,8.5,25.0,16.5,2.94,High
+Technical,Junior Librarian (School/Dist),5.0,12.5,7.5,2.5,Mid
+State Govt,Rajasthan LDC/Jr. Assistant,4.5,10.5,6.0,2.33,Mid
+Railway,RRB Technician,5.0,12.5,7.5,2.5,Mid
+Allied Health,Medical Lab Technology (MLT),4.0,11.0,7.0,2.75,Mid
+Manufacturing,Quality Control / NDT Tech,5.75,18.0,12.25,3.13,Mid
+Govt,Diplomatic Services (Foundation),12.5,40.0,27.5,3.2,High
+Creative,Video Editing Technician,5.75,18.5,12.75,3.22,Mid
+Sanitation,Junior Sanitary Inspector,4.25,10.5,6.25,2.47,Mid
+Sports,Sports Management,7.25,31.5,24.25,4.34,Mid
+State Govt,Anganwadi Supervisor,3.8,8.25,4.45,2.17,Low
+Safety,Fire & Safety Technician,5.0,14.0,9.0,2.8,Mid
+Design,B.Des (Product/Industrial),9.25,40.0,30.75,4.32,High
+Design,Interior Design,6.0,21.0,15.0,3.5,Mid
+Health/Wellness,Nutritionist / Diet Consultant,5.0,17.5,12.5,3.5,Mid
+Media,Science Journalism / Podcasting,6.25,23.5,17.25,3.76,Mid
+Modern Tech,Quantum Computing,20.0,55.0,35.0,2.75,High
+Design,B.Arch (Architecture),6.25,26.5,20.25,4.24,Mid
+Transport,Aircraft Maint Support Tech,8.75,28.0,19.25,3.2,High
+Stem,Research Fellowships,6.15,18.5,12.35,3.01,Mid
+Environment,Renewable Energy Technology,9.5,35.0,25.5,3.68,High
+Tech,Robotics (Alt Entry),7.75,29.0,21.25,3.74,Mid
+Tech,Additive Manufacturing Asst.,7.0,22.5,15.5,3.21,Mid
+Technical,Technician-A / Technician-B,4.5,11.75,7.25,2.61,Mid
+State Govt,JSSC LDC / Clerk,4.35,10.0,5.65,2.3,Mid
+Environment,Meteorology / Weather Forecasting,8.5,25.0,16.5,2.94,High
+State Govt,Home Guard,2.4,6.0,3.6,2.5,Low
+Construction,Draftsman (Civil/Arch),4.75,13.5,8.75,2.84,Mid
+Service,Cruise Mgmt,14.0,40.0,26.0,2.86,High
+Police/Excise,Sub-Inspector (Excise),7.25,16.0,8.75,2.21,Mid
+Business/Corp,Business Analyst,10.0,35.0,25.0,3.5,High
+It & Tech,Blockchain,17.0,50.0,33.0,2.94,High
+Space,Astronautical Foundation,16.0,75.0,59.0,4.69,High
+Modern Finance,FinTech Specialist,14.0,57.5,43.5,4.11,High
+Tech,Cloud & DevOps,13.75,65.0,51.25,4.73,High
+Creative,Graphic Design Technician,4.75,14.0,9.25,2.95,Mid
+Marketing,Digital Marketing (Analytics),7.0,29.0,22.0,4.14,Mid
+State Govt,BSSC Inter Level Clerk,4.25,9.75,5.5,2.29,Mid
+Future Tech,Quantum Computing,22.0,60.0,38.0,2.73,High
+Agriculture,Dairy Processing Technician,5.0,14.0,9.0,2.8,Mid
+Creative Tech,Game / VFX Artist,7.5,32.5,25.0,4.33,Mid
+Analytics,Economics / Financial Modeling,11.75,46.5,34.75,3.96,High
+Aviation,Cabin Crew,8.0,18.5,10.5,2.31,Mid
+Design,3D Printing & Rapid Prototyping,10.0,40.0,30.0,4.0,High
+Defense,Indian Army Soldier Technical,5.6,14.0,8.4,2.5,Mid
+Intelligence,Security Assistant,6.0,14.5,8.5,2.42,Mid
+Defense,Nursing Assistant (Army),5.25,12.75,7.5,2.43,Mid
+Technical,Junior Technical Asst,5.5,14.0,8.5,2.55,Mid
+Automotive,Fleet Maintenance Technician,4.75,12.5,7.75,2.63,Mid
+Fashion,Lifestyle / Fashion Consultant,5.75,25.0,19.25,4.35,Mid
+Electronics,Microelectronics Assembly,8.5,29.0,20.5,3.41,High
+Railway,Ticket Collector / Typist,4.75,11.25,6.5,2.37,Mid
+Ssc,SSC Selection Post (Matric/HS),5.0,12.5,7.5,2.5,Mid
+State Govt,MP Patwari / Clerk,4.35,9.75,5.4,2.24,Mid
+Environment,Geology / Applied Geology,7.75,29.0,21.25,3.74,Mid
+Design,Interior Design,6.0,21.0,15.0,3.5,Mid
+Allied Health,Occupational Therapy,5.75,18.0,12.25,3.13,Mid
+Retail,Retail Store Manager,6.75,21.0,14.25,3.11,Mid
+Tech,UI / UX Design,11.25,47.5,36.25,4.22,High
+Defense,Intelligence Services,10.5,32.5,22.0,3.1,High
+Manufacturing,Production Planning Technician,6.25,21.0,14.75,3.36,Mid
+Aerospace,Defense Equipment Maint Tech,12.0,44.0,32.0,3.67,High
+Creative,Animation Technician,6.25,22.5,16.25,3.6,Mid
+Design,Scientific Illustration / Visualization,7.25,29.0,21.75,4.0,Mid
+Transport,Railway Signal Technician,7.0,21.5,14.5,3.07,Mid
+State Govt,LDC / Junior Assistant,3.65,8.5,4.85,2.33,Low
+Technical,Lab Asst (Agri / School),3.9,9.0,5.1,2.31,Low
+Life Sciences,BSc Biotech / Microbiology,4.25,16.0,11.75,3.76,Mid
+Environment,Climate Tech Ops Assistant,8.5,28.0,19.5,3.29,High
+Environment,Waste Management / Pollution Control,6.5,20.0,13.5,3.08,Mid
+Pure Science,Astrophysics / Space Science,12.0,46.5,34.5,3.88,High
+Specialized,UX Researcher,11.75,45.0,33.25,3.83,High
+Creative,Music Production,7.25,50.0,42.75,6.9,Mid
+Transport,Motor Vehicle Inspector (Jr),6.75,16.0,9.25,2.37,Mid
+Environment,Environmental Science & Sustainability,8.5,32.5,24.0,3.82,High
+Engineering,Aeronautical / Aerospace Engg,11.5,52.5,41.0,4.57,High
+State Govt,Gram Sevak / VDO,4.65,11.25,6.6,2.42,Mid
+Energy,EV Charging Infra Technician,7.0,22.5,15.5,3.21,Mid
+Arts & Humanities,BA Geography,4.5,13.0,8.5,2.89,Mid
+It & Tech,Data Entry & Ops Specialist,3.2,8.0,4.8,2.5,Low
+Pharma,Herbal / Natural Medicine,5.75,18.5,12.75,3.22,Mid
+Health/Wellness,Fitness / Personal Trainer,5.5,26.0,20.5,4.73,Mid
+Admin,Secretariat Assistant,6.75,16.0,9.25,2.37,Mid
+Defense,Navy Sailor (SSR) / Airmen,5.25,12.0,6.75,2.29,Mid
+Chemical,Water Treatment Technician,5.0,14.0,9.0,2.8,Mid
+Performing Arts,Screenwriter,7.0,45.0,38.0,6.43,Mid
+Psychology,Forensic Psychology,7.25,29.0,21.75,4.0,Mid
+It & Tech,Data Science / AI / ML Pathways,16.0,40.0,24.0,2.5,High
+Pure Science,Integrated M.Sc / Research,7.0,25.0,18.0,3.57,Mid
+Specialized,Behavioral Scientist,12.5,40.0,27.5,3.2,High
+Specialized,Clinical Research,7.0,29.0,22.0,4.14,Mid
+Sports,Gym / Wellness Consultant,5.5,21.0,15.5,3.82,Mid
+Media & Comm,PR Executive,5.25,18.5,13.25,3.52,Mid
+Coast Guard,Navik (General Duty / DB),5.15,12.0,6.85,2.33,Mid
+Tech,AI / ML (Foundation),14.0,40.0,26.0,2.86,High
+Media & Comm,Script Writer,5.75,25.0,19.25,4.35,Mid
+Agriculture,Agricultural Economics / Agribusiness,8.5,32.5,24.0,3.82,High
+Environment,Composting & Biofertilizer Tech,3.65,9.75,6.1,2.67,Low
+Pure Science,Research Fellowships (Ph.D),6.5,18.5,12.0,2.85,Mid
+Manufacturing,Lean Manufacturing Tech,8.0,26.5,18.5,3.31,Mid
+Aviation,Air Traffic Control,15.0,41.5,26.5,2.77,High
