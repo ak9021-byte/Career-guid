@@ -1,4 +1,4 @@
-import streamlit as st #strimlit 
+import streamlit as st
 import mysql.connector
 import pandas as pd
 from fpdf import FPDF
@@ -7,7 +7,7 @@ import os
 from sklearn.ensemble import RandomForestClassifier, GradientBoostingRegressor
 from sklearn.preprocessing import LabelEncoder
 
-# -------- LOAD DATA --------
+# -------- LOAD DATA --------updated
 @st.cache_data
 def load_data():
     try:
