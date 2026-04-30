@@ -1,4 +1,4 @@
-import streamlit as st
+import streamlit as st #strimlit 
 import mysql.connector
 import pandas as pd
 from fpdf import FPDF
